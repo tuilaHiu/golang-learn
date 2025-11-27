@@ -1,0 +1,21 @@
+My golang notes:
+1. var: define a param in go 
+  There are two ways to define a param in go:
+  .) Use var
+    var x int
+    var name string
+  .) Short way
+    x:=10
+    name:= "Hiếu"
+
+2. package "sync": package for syncing goroutines
+    import "sync"
+  Some useful functions in this package:
+  - WaitGroup
+  - Mutex
+  - RWMutex
+  - Cond
+  - Once
+ 
+3. define a special structure
+  ch:= make(chan int) //chan int: an interger channel
